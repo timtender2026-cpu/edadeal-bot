@@ -1,0 +1,28 @@
+# Секретные данные — НИКОГДА не заливать
+.env
+session/
+user_cities.json
+search_log.csv
+
+# Логи
+*.log
+bot_err.log
+bot.log
+
+# Отладочные файлы
+debug_page.html
+debug_screenshot.png
+debug.py
+test_*.py
+check_html.py
+test_api_direct.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# Windows
+Thumbs.db
+Desktop.ini
